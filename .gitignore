@@ -1,0 +1,6 @@
+TCS_Syllabus.docx
+output.json
+.venv/
+__pycache__/
+*.py[cod]
+.env
